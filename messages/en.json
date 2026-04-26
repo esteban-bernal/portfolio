@@ -1,0 +1,74 @@
+{
+  "nav": {
+    "home": "Home",
+    "work": "Work",
+    "about": "About",
+    "stack": "Stack",
+    "contact": "Contact",
+    "available": "Available"
+  },
+  "hero": {
+    "pill": "Software Developer · Spain",
+    "title": "I build software<br></br>for <em>real</em> problems.",
+    "subtitle": "I work between backend and business — from <strong>SAP</strong> and <strong>.NET</strong> to modern interfaces with <strong>React</strong> and <strong>Next.js</strong>. I cover the full lifecycle of a product.",
+    "cta": "View projects"
+  },
+  "projects": {
+    "pill": "Work",
+    "title": "Real projects, <em>in production</em>.",
+    "subtitle": "Systems designed for daily use — with technical decisions, business context, and outcomes.",
+    "featured": "Featured",
+    "viewCase": "View case"
+  },
+  "about": {
+    "pill": "About",
+    "title": "<em>3 years</em> building software that's used every day.",
+    "p1": "I'm a <strong>software developer</strong> based in Spain. My work sits between code and business: understanding real processes and turning them into tools that work in production.",
+    "p2": "Since 2023 I've been working at <strong>Litalsa</strong>, developing applications in <strong>Blazor</strong> and <strong>C#</strong>, and rolling out solutions on <strong>SAP</strong> with <strong>ABAP</strong>. In parallel, I build projects with <strong>Next.js</strong> and <strong>React</strong>, where the interface matters as much as the logic.",
+    "p3": "What interests me is the less visible side: architecture, integration between systems, and the detail in the interface. That's where a product actually starts to work.",
+    "memoryCaption": "A memory that taught me to think big.",
+    "memoryMeta": "Madrid · 2012",
+    "memoryAlt": "Esteban Bernal as a kid with Florentino Pérez",
+    "experience": "Experience",
+    "experiencePresent": "Now",
+    "location": "Spain · UTC+1"
+  },
+  "stack": {
+    "pill": "Stack",
+    "title": "The stack I <em>build with</em>.",
+    "subtitle": "From enterprise environments to modern web development.",
+    "categories": {
+      "backend": "Backend",
+      "frontend": "Frontend",
+      "data": "Data",
+      "tooling": "Tooling"
+    }
+  },
+  "contact": {
+    "pill": "Let's talk",
+    "title": "Got something to build? <em>Let's talk</em>.",
+    "subtitle": "Open to interesting projects and roles where software has real impact."
+  },
+  "footer": {
+    "brand": "Software developer building applications that actually get used.",
+    "nav": "Navigation",
+    "social": "Social",
+    "copyright": "© {year} Esteban Bernal",
+    "version": "v1.0 · Last updated: Apr 2026"
+  },
+  "project": {
+    "back": "Back to work",
+    "client": "Client",
+    "sector": "Sector",
+    "role": "Role",
+    "stack": "Stack",
+    "demo": "View live demo",
+    "repo": "Code on GitHub",
+    "previous": "Previous",
+    "next": "Next"
+  },
+  "language": {
+    "switchTo": "ES",
+    "current": "English"
+  }
+}

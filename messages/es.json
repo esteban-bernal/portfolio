@@ -1,0 +1,74 @@
+{
+  "nav": {
+    "home": "Inicio",
+    "work": "Trabajo",
+    "about": "Sobre mí",
+    "stack": "Stack",
+    "contact": "Contacto",
+    "available": "Disponible"
+  },
+  "hero": {
+    "pill": "Software Developer · España",
+    "title": "Construyo software<br></br>para problemas <em>reales</em>.",
+    "subtitle": "Trabajo entre backend y negocio — desde <strong>SAP</strong> y <strong>.NET</strong> hasta interfaces modernas con <strong>React</strong> y <strong>Next.js</strong>. Cubro el ciclo completo de un producto.",
+    "cta": "Ver proyectos"
+  },
+  "projects": {
+    "pill": "Trabajo",
+    "title": "Proyectos reales, en <em>producción</em>.",
+    "subtitle": "Sistemas diseñados para usarse en el día a día — con decisiones técnicas, contexto de negocio y resultados.",
+    "featured": "Destacado",
+    "viewCase": "Ver caso"
+  },
+  "about": {
+    "pill": "Sobre mí",
+    "title": "<em>3 años</em> construyendo software que se usa todos los días.",
+    "p1": "Soy <strong>software developer</strong> en España. Mi trabajo está entre el código y el negocio: entender procesos reales y convertirlos en herramientas que funcionan en producción.",
+    "p2": "Desde 2023 trabajo en <strong>Litalsa</strong> desarrollando aplicaciones en <strong>Blazor</strong> y <strong>C#</strong>, e implantando soluciones sobre <strong>SAP</strong> con <strong>ABAP</strong>. En paralelo, construyo proyectos con <strong>Next.js</strong> y <strong>React</strong>, donde la interfaz importa tanto como la lógica.",
+    "p3": "Me interesa la parte menos visible: la arquitectura, la integración entre sistemas y el detalle en la interfaz. Ahí es donde un producto empieza a funcionar de verdad.",
+    "memoryCaption": "Un recuerdo que me enseñó a pensar en grande.",
+    "memoryMeta": "Madrid · 2012",
+    "memoryAlt": "Esteban Bernal de niño con Florentino Pérez",
+    "experience": "Experiencia",
+    "experiencePresent": "Hoy",
+    "location": "España · UTC+1"
+  },
+  "stack": {
+    "pill": "Stack",
+    "title": "Stack con el que <em>construyo</em>.",
+    "subtitle": "Desde entornos enterprise hasta desarrollo moderno en web.",
+    "categories": {
+      "backend": "Backend",
+      "frontend": "Frontend",
+      "data": "Datos",
+      "tooling": "Tooling"
+    }
+  },
+  "contact": {
+    "pill": "Hablemos",
+    "title": "Si tienes algo que construir, <em>hablemos</em>.",
+    "subtitle": "Abierto a proyectos interesantes y posiciones donde el software tenga impacto real."
+  },
+  "footer": {
+    "brand": "Software developer construyendo aplicaciones que se usan de verdad.",
+    "nav": "Navegación",
+    "social": "Redes",
+    "copyright": "© {year} Esteban Bernal",
+    "version": "v1.0 · Última actualización: Abr 2026"
+  },
+  "project": {
+    "back": "Volver al trabajo",
+    "client": "Cliente",
+    "sector": "Sector",
+    "role": "Rol",
+    "stack": "Stack",
+    "demo": "Ver demo en vivo",
+    "repo": "Código en GitHub",
+    "previous": "Anterior",
+    "next": "Siguiente"
+  },
+  "language": {
+    "switchTo": "EN",
+    "current": "Español"
+  }
+}
