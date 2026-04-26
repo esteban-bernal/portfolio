@@ -25,7 +25,6 @@ export function LanguageSwitcher() {
       disabled={pending}
       onClick={() => {
         startTransition(() => {
-          // @ts-expect-error pathname tipado via next-intl
           router.replace(pathname, { locale: target });
         });
       }}
