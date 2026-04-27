@@ -9,7 +9,7 @@ export const SITE_NAME = "Esteban Bernal";
 export const SITE_TITLE = "Esteban Bernal — Software Developer";
 
 export const SITE_DESCRIPTION =
-  "Software developer afincado en España. Especializado en backend con SAP, ABAP y .NET, y cómodo en frontend con Next.js y React. Cubro el ciclo completo de un producto.";
+  "Software developer en España. Trabajo entre backend y negocio — desde SAP y .NET hasta interfaces modernas con React y Next.js. Cubro el ciclo completo de un producto.";
 
 export const SITE_LOCALE = "es_ES";
 
@@ -23,7 +23,6 @@ export const AUTHOR_LOCATION = {
   timezone: "Europe/Madrid",
 };
 
-/** Handles públicos. Se usan también en JSON-LD `sameAs`. */
 export const SOCIAL_LINKS = {
   github: "https://github.com/esteban-bernal",
   linkedin:

@@ -11,7 +11,9 @@
     "pill": "Software Developer · España",
     "title": "Construyo software<br></br>para problemas <em>reales</em>.",
     "subtitle": "Trabajo entre backend y negocio — desde <strong>SAP</strong> y <strong>.NET</strong> hasta interfaces modernas con <strong>React</strong> y <strong>Next.js</strong>. Cubro el ciclo completo de un producto.",
-    "cta": "Ver proyectos"
+    "cta": "Ver proyectos",
+    "ogTitleLead": "Construyo software para problemas",
+    "ogTitleEm": "reales"
   },
   "projects": {
     "pill": "Trabajo",

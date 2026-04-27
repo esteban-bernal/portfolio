@@ -70,11 +70,9 @@ export default async function Image({
               maxWidth: 1000,
             }}
           >
-            <span>
-              {t("titleBefore")} {t("titleMiddle")}&nbsp;
-            </span>
+            <span>{t("ogTitleLead")}&nbsp;</span>
             <span style={{ color: "#f0f0f1", fontStyle: "italic" }}>
-              {t("titleEmphasis")}.
+              {t("ogTitleEm")}.
             </span>
           </div>
         </div>

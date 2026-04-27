@@ -11,7 +11,9 @@
     "pill": "Software Developer · Spain",
     "title": "I build software<br></br>for <em>real</em> problems.",
     "subtitle": "I work between backend and business — from <strong>SAP</strong> and <strong>.NET</strong> to modern interfaces with <strong>React</strong> and <strong>Next.js</strong>. I cover the full lifecycle of a product.",
-    "cta": "View projects"
+    "cta": "View projects",
+    "ogTitleLead": "I build software for",
+    "ogTitleEm": "real problems"
   },
   "projects": {
     "pill": "Work",
