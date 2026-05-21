@@ -32,6 +32,7 @@ function readProjectFile(filename: string, slug: string): Project {
     repo: data.repo ? String(data.repo) : undefined,
     stack: Array.isArray(data.stack) ? data.stack.map(String) : [],
     featured: Boolean(data.featured ?? false),
+    sideProject: Boolean(data.sideProject ?? false),
   };
 
   return { ...meta, content };
@@ -72,11 +73,20 @@ export function getAllProjects(locale: string = "es"): Project[] {
 }
 
 export function getFeaturedProject(locale: string = "es"): Project | null {
-  return getAllProjects(locale).filter((p) => p.featured)[0] ?? null;
+  return (
+    getAllProjects(locale).filter((p) => p.featured && !p.sideProject)[0] ??
+    null
+  );
 }
 
 export function getNonFeaturedProjects(locale: string = "es"): Project[] {
-  return getAllProjects(locale).filter((p) => !p.featured);
+  return getAllProjects(locale).filter(
+    (p) => !p.featured && !p.sideProject,
+  );
+}
+
+export function getSideProjects(locale: string = "es"): Project[] {
+  return getAllProjects(locale).filter((p) => p.sideProject);
 }
 
 export function getProjectBySlug(

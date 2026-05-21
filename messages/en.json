@@ -5,15 +5,15 @@
     "about": "About",
     "stack": "Stack",
     "contact": "Contact",
-    "available": "Available"
+    "available": "Open to projects"
   },
   "hero": {
     "pill": "Software Developer · Spain",
-    "title": "I build software<br></br>for <em>real</em> problems.",
-    "subtitle": "I work between backend and business — from <strong>SAP</strong> and <strong>.NET</strong> to modern interfaces with <strong>React</strong> and <strong>Next.js</strong>. I cover the full lifecycle of a product.",
+    "title": "I build software<br></br>for <em>industry</em>.",
+    "subtitle": "Custom applications in <strong>Blazor</strong> and <strong>.NET</strong> for industrial companies: <strong>SAP</strong> integrations, shop-floor systems and tools used every day.",
     "cta": "View projects",
     "ogTitleLead": "I build software for",
-    "ogTitleEm": "real problems"
+    "ogTitleEm": "industry"
   },
   "projects": {
     "pill": "Work",
@@ -22,12 +22,18 @@
     "featured": "Featured",
     "viewCase": "View case"
   },
+  "sideProjects": {
+    "pill": "Side projects",
+    "title": "<em>Own</em> projects in motion.",
+    "subtitle": "Initiatives of my own where I apply what I learn in other stacks and business models."
+  },
   "about": {
     "pill": "About",
     "title": "<em>3 years</em> building software that's used every day.",
-    "p1": "I'm a <strong>software developer</strong> based in Spain. My work sits between code and business: understanding real processes and turning them into tools that work in production.",
-    "p2": "Since 2023 I've been working at <strong>Litalsa</strong>, developing applications in <strong>Blazor</strong> and <strong>C#</strong>, and rolling out solutions on <strong>SAP</strong> with <strong>ABAP</strong>. In parallel, I build projects with <strong>Next.js</strong> and <strong>React</strong>, where the interface matters as much as the logic.",
-    "p3": "What interests me is the less visible side: architecture, integration between systems, and the detail in the interface. That's where a product actually starts to work.",
+    "p1": "I'm a <strong>software developer</strong> specialized in custom applications for industrial environments. My work sits between code and business: understanding how a real factory actually works and turning it into tools that get the job done.",
+    "p2": "Since 2023 I've been working at <strong>Litalsa</strong>, developing applications in <strong>Blazor</strong> and <strong>C#</strong>, and rolling out solutions on <strong>SAP</strong> with <strong>ABAP</strong>. I've built shop-floor applications, internal platforms, SAP integrations and large-scale data migrations. I know the <strong>metal</strong>, <strong>coatings</strong> and <strong>lithography</strong> sectors well.",
+    "p3": "I work with every level of the organization: from leadership down to plant operators. What interests me most is the less visible side — architecture, integration between systems, and the SQL queries that hold an application together once there's real data behind it. I enjoy projects where I have room to propose a solution, not just execute what was already decided.",
+    "p4": "In parallel I build my own projects with <strong>Next.js</strong> and <strong>React</strong>, where the interface matters as much as the logic.",
     "memoryCaption": "A memory that taught me to think big.",
     "memoryMeta": "Madrid · 2012",
     "memoryAlt": "Esteban Bernal as a kid with Florentino Pérez",
@@ -38,7 +44,7 @@
   "stack": {
     "pill": "Stack",
     "title": "The stack I <em>build with</em>.",
-    "subtitle": "From enterprise environments to modern web development.",
+    "subtitle": "From industrial environments with SAP to modern web development.",
     "categories": {
       "backend": "Backend",
       "frontend": "Frontend",
@@ -48,15 +54,15 @@
   },
   "contact": {
     "pill": "Let's talk",
-    "title": "Got something to build? <em>Let's talk</em>.",
-    "subtitle": "Open to interesting projects and roles where software has real impact."
+    "title": "Got something <em>industrial</em> in mind?",
+    "subtitle": "An application to extend, a legacy system to modernize, or something SAP doesn't quite cover? Tell me what you're working on and I'll get back to you within 24 hours."
   },
   "footer": {
     "brand": "Software developer building applications that actually get used.",
     "nav": "Navigation",
     "social": "Social",
     "copyright": "© {year} Esteban Bernal",
-    "version": "v1.0 · Last updated: Apr 2026"
+    "version": "v1.0 · Last updated: May 2026"
   },
   "project": {
     "back": "Back to work",

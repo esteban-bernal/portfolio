@@ -5,15 +5,15 @@
     "about": "Sobre mí",
     "stack": "Stack",
     "contact": "Contacto",
-    "available": "Disponible"
+    "available": "Abierto a proyectos"
   },
   "hero": {
     "pill": "Software Developer · España",
-    "title": "Construyo software<br></br>para problemas <em>reales</em>.",
-    "subtitle": "Trabajo entre backend y negocio — desde <strong>SAP</strong> y <strong>.NET</strong> hasta interfaces modernas con <strong>React</strong> y <strong>Next.js</strong>. Cubro el ciclo completo de un producto.",
+    "title": "Construyo software<br></br>para <em>industria</em>.",
+    "subtitle": "Aplicaciones a medida en <strong>Blazor</strong> y <strong>.NET</strong> para empresas industriales: integraciones con <strong>SAP</strong>, sistemas de planta y herramientas que se usan a diario.",
     "cta": "Ver proyectos",
-    "ogTitleLead": "Construyo software para problemas",
-    "ogTitleEm": "reales"
+    "ogTitleLead": "Construyo software para",
+    "ogTitleEm": "industria"
   },
   "projects": {
     "pill": "Trabajo",
@@ -22,12 +22,18 @@
     "featured": "Destacado",
     "viewCase": "Ver caso"
   },
+  "sideProjects": {
+    "pill": "Side projects",
+    "title": "Proyectos <em>propios</em> en marcha.",
+    "subtitle": "Iniciativas propias donde aplico lo que aprendo en otros stacks y modelos de negocio."
+  },
   "about": {
     "pill": "Sobre mí",
     "title": "<em>3 años</em> construyendo software que se usa todos los días.",
-    "p1": "Soy <strong>software developer</strong> en España. Mi trabajo está entre el código y el negocio: entender procesos reales y convertirlos en herramientas que funcionan en producción.",
-    "p2": "Desde 2023 trabajo en <strong>Litalsa</strong> desarrollando aplicaciones en <strong>Blazor</strong> y <strong>C#</strong>, e implantando soluciones sobre <strong>SAP</strong> con <strong>ABAP</strong>. En paralelo, construyo proyectos con <strong>Next.js</strong> y <strong>React</strong>, donde la interfaz importa tanto como la lógica.",
-    "p3": "Me interesa la parte menos visible: la arquitectura, la integración entre sistemas y el detalle en la interfaz. Ahí es donde un producto empieza a funcionar de verdad.",
+    "p1": "Soy <strong>software developer</strong> especializado en aplicaciones a medida para entornos industriales. Mi trabajo está entre el código y el negocio: entender cómo funciona una planta de verdad y convertirlo en herramientas que sirven.",
+    "p2": "Desde 2023 trabajo en <strong>Litalsa</strong> desarrollando aplicaciones en <strong>Blazor</strong> y <strong>C#</strong>, e implantando soluciones sobre <strong>SAP</strong> con <strong>ABAP</strong>. He construido aplicaciones de planta, plataformas internas, integraciones con SAP y migraciones de datos de gran volumen. Conozco bien los sectores <strong>metal</strong>, <strong>barnizado</strong> y <strong>litografía</strong>.",
+    "p3": "Trabajo con todos los niveles de la organización: desde dirección hasta operarios de planta. Me interesa especialmente la parte menos visible: la arquitectura, la integración entre sistemas y el detalle de las consultas SQL que sostienen una aplicación cuando hay datos de verdad. Disfruto los proyectos donde tengo libertad para proponer una solución, no sólo ejecutar lo que ya está pensado.",
+    "p4": "En paralelo construyo proyectos propios con <strong>Next.js</strong> y <strong>React</strong>, donde la interfaz importa tanto como la lógica.",
     "memoryCaption": "Un recuerdo que me enseñó a pensar en grande.",
     "memoryMeta": "Madrid · 2012",
     "memoryAlt": "Esteban Bernal de niño con Florentino Pérez",
@@ -38,7 +44,7 @@
   "stack": {
     "pill": "Stack",
     "title": "Stack con el que <em>construyo</em>.",
-    "subtitle": "Desde entornos enterprise hasta desarrollo moderno en web.",
+    "subtitle": "Desde entornos industriales con SAP hasta desarrollo moderno en web.",
     "categories": {
       "backend": "Backend",
       "frontend": "Frontend",
@@ -48,15 +54,15 @@
   },
   "contact": {
     "pill": "Hablemos",
-    "title": "Si tienes algo que construir, <em>hablemos</em>.",
-    "subtitle": "Abierto a proyectos interesantes y posiciones donde el software tenga impacto real."
+    "title": "¿Tienes algo <em>industrial</em> en mente?",
+    "subtitle": "¿Una aplicación que ampliar, un sistema legacy que modernizar o algo que SAP no cubre del todo? Cuéntame en qué estás y te respondo en 24h."
   },
   "footer": {
     "brand": "Software developer construyendo aplicaciones que se usan de verdad.",
     "nav": "Navegación",
     "social": "Redes",
     "copyright": "© {year} Esteban Bernal",
-    "version": "v1.0 · Última actualización: Abr 2026"
+    "version": "v1.0 · Última actualización: May 2026"
   },
   "project": {
     "back": "Volver al trabajo",

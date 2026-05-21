@@ -71,6 +71,7 @@ export function About() {
               )}
 
               <p>{t("p3")}</p>
+              <p>{t.rich("p4", { strong: strongRender })}</p>
             </div>
           </Reveal>
 

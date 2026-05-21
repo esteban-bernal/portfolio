@@ -13,12 +13,12 @@ const categories: Category[] = [
     icon: "B",
     titleKey: "backend",
     items: [
-      "SAP",
-      "ABAP",
       "C# / .NET",
+      "ABAP",
+      "SAP",
+      "ASP.NET",
       "Visual Basic",
       "Java",
-      "Python",
       "Node.js",
     ],
   },
@@ -26,24 +26,24 @@ const categories: Category[] = [
     icon: "F",
     titleKey: "frontend",
     items: [
+      "Blazor",
       "HTML / CSS",
       "JavaScript",
       "TypeScript",
       "React",
       "Next.js",
-      "Blazor",
       "Tailwind CSS",
     ],
   },
   {
     icon: "D",
     titleKey: "data",
-    items: ["SQL Server", "SAP HANA", "PostgreSQL"],
+    items: ["SQL Server", "T-SQL", "SAP HANA", "PostgreSQL"],
   },
   {
     icon: "T",
     titleKey: "tooling",
-    items: ["Azure", "Azure DevOps", "Git / GitHub", "Vercel"],
+    items: ["Azure", "Azure DevOps", "Docker", "Power BI", "Git / GitHub", "Vercel"],
   },
 ];
 

@@ -9,7 +9,7 @@ export const SITE_NAME = "Esteban Bernal";
 export const SITE_TITLE = "Esteban Bernal — Software Developer";
 
 export const SITE_DESCRIPTION =
-  "Software developer en España. Trabajo entre backend y negocio — desde SAP y .NET hasta interfaces modernas con React y Next.js. Cubro el ciclo completo de un producto.";
+  "Software developer en España. Aplicaciones a medida en Blazor y .NET para empresas industriales: integraciones con SAP, sistemas de planta y herramientas que se usan a diario.";
 
 export const SITE_LOCALE = "es_ES";
 

@@ -16,6 +16,7 @@ export type ProjectMeta = {
   repo?: string;
   stack: string[];
   featured: boolean;
+  sideProject?: boolean;
 };
 
 /**

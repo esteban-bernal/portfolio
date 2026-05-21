@@ -4,6 +4,7 @@ import { About } from "@/components/sections/about";
 import { Contact } from "@/components/sections/contact";
 import { Hero } from "@/components/sections/hero";
 import { Projects } from "@/components/sections/projects";
+import { SideProjects } from "@/components/sections/side-projects";
 import { Stack } from "@/components/sections/stack";
 
 export default async function HomePage({
@@ -20,6 +21,7 @@ export default async function HomePage({
       <Projects locale={locale} />
       <About />
       <Stack />
+      <SideProjects locale={locale} />
       <Contact />
     </>
   );
